@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#e6ecf7" />
+    <script>
+      try {
+        var k = localStorage.getItem('lh.look')
+        if (k === 'light' || k === 'dark') {
+          document.documentElement.classList.add('clay')
+          if (k === 'dark') document.documentElement.classList.add('dark')
+          document.querySelector('meta[name=theme-color]').content = k === 'dark' ? '#292b35' : '#e1e5ec'
+        }
+      } catch (e) {}
+    </script>
     <title>Lube Hub</title>
     <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="apple-touch-icon" href="./icon-192.png" />
@@ -13,9 +23,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous" />
-    <script type="module" crossorigin src="./assets/index-CIZD4U-p.js"></script>
+    <script type="module" crossorigin src="./assets/index-pltdtmn6.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/vendor-CfwSgNjh.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DgC3oSrG.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CeSGVNM1.css">
   </head>
   <body>
     <div id="root"></div>
